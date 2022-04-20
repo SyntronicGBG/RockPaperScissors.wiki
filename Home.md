@@ -6,6 +6,10 @@ In this Wiki you will find useful documentation and information about this proje
 
 > **Product aim:** Develop an application to classify hand gestures from a video feed.
 
+
+***
+
+
 DSMI Team Members:
 * Emma Nirvin
 * Kevin Andersson
