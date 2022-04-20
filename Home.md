@@ -1,4 +1,4 @@
-_**Welcome to the RockPaperScissor wiki! **_
+_**Welcome to the RockPaperScissor wiki!**_
 
 In this Wiki you will find useful documentation and information about this project.
 
